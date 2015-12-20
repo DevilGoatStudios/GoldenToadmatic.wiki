@@ -1,3 +1,4 @@
-Getting started with the Raspberry PI (not specific for this project)
+### Getting started with the Raspberry PI (not specific for this project)
 
-[Raspberry PI Basic Tutorials](https://learn.adafruit.com/series/learn-raspberry-pi)
+[Adafruit Raspberry PI Basic Tutorials](https://learn.adafruit.com/series/learn-raspberry-pi)  
+_Important note : In the lesson 1 of this tutorial, it is recommanded to use the Fedora ARM Installer when formating the SD card using a Windows computer. However this tool does not work with windows 8/10, use [Win32DiskImager](http://elinux.org/RPi_Easy_SD_Card_Setup#Using_the_Win32DiskImager_program) instead._
