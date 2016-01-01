@@ -4,4 +4,5 @@ _Important note : In the lesson 1 of this tutorial, it is recommanded to use the
 
 2. **Getting started with the nRF24L01+ (2.4 GHz Wireless Transceiver)**  
 [[nRF24L01+ with Raspberry PI|nRF24L01+-with-Raspberry-PI]]  
-[[nRF24L01+ with Arduino|nRF24L01+-with-Arduino]]
+[[nRF24L01+ with Arduino|nRF24L01+-with-Arduino]]  
+_The [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P/%28language%29/eng-GB) toto_
