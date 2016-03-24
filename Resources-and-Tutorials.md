@@ -7,8 +7,8 @@ _Important note : In the lesson 1 of this tutorial, it is recommanded to use the
 [[nRF24L01+ with Arduino|nRF24L01+-with-Arduino]]  
 _The [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P) use the [SPI](https://en.wikipedia.org/wiki/Serial_Peripheral_Interface_Bus) interface to communicate with the application microcontroller_
 
-3. **My sensors**
+3. **My sensors**  
 https://www.mysensors.org/
 
-4. **EasyIoT**
+4. **EasyIoT**  
 http://iot-playground.com/build
